@@ -1,5 +1,5 @@
 markdown-it-py==3.0.0
 mdit-py-plugins==0.4.2
-pypdf==6.21.2
+pypdf==7.2.0
 pypdfium2==4.30.0
 PyYAML==6.0.3
